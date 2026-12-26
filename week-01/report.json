@@ -1,0 +1,21 @@
+{
+  "total_valid_entries": 5,
+  "skipped_lines": 2,
+  "level_counts": {
+    "INFO": 2,
+    "WARNING": 1,
+    "ERROR": 2
+  },
+  "errors": [
+    {
+      "timestamp": "2026-12-26 10:02:00",
+      "level": "ERROR",
+      "message": "Database connection timed out"
+    },
+    {
+      "timestamp": "2026-12-26 10:02:00",
+      "level": "ERROR",
+      "message": "Retry failed: connection refused"
+    }
+  ]
+}

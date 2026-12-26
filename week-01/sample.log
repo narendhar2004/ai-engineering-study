@@ -1,0 +1,8 @@
+2026-12-26 10:00:00 | INFO | Application started
+
+2026-12-26 10:01:15 | WARNING | Disk space running low
+This is a completely malformed line without pipes
+2026-12-26 10:02:00 | ERROR | Database connection timed out
+2026-12-26 10:02:00 | ERROR | Retry failed: connection refused
+2026-12-26 10:03:45 | CRITICAL | Invalid level example
+2026-12-26 10:05:00 | INFO | Health check passed
